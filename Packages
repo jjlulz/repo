@@ -14,6 +14,22 @@ Description: iOS 16 style battery percentage inside the status bar battery icon 
 Author: jjlulz
 Name: Ampere remake [iOS 12]
 
+Package: com.jjlulz.liquidass12
+Version: 0.08b
+Architecture: iphoneos-arm
+Maintainer: jjlulz
+Installed-Size: 644
+Depends: mobilesubstrate, preferenceloader, firmware (>= 12.2), firmware (<< 13.0)
+Filename: debs/com.jjlulz.liquidass12_0.08b_iphoneos-arm.deb
+Size: 111692
+MD5sum: ec4bcd9cc4522d0c7a979824b8ed1ee5
+SHA1: 16cca7016ef554d90bc9932f9ffc348076f0f29c
+SHA256: a517dcbbca602e5f357f2c6b977e5deeb5cb7bfb22b4fc15d39f50db1ce6ba58
+Section: Tweaks
+Description: Glass-style blur for the dock, folders and banners and some other stuff on iOS 12 (port of dylv's Liquid (Gl)ass)
+Author: jjlulz (iOS 12 port), dylv (original tweak)
+Name: Liquid (Gl)ass 12
+
 Package: com.jjlulz.liquidglass
 Version: 0.1.0
 Architecture: iphoneos-arm
