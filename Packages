@@ -46,58 +46,6 @@ Description: iOS 26 style Liquid Glass (Metal) for iOS 12: dock, folders, banner
 Author: jjlulz
 Name: LiquidGlass12
 
-Package: com.jjlulz.liquidglass
-Version: 3.0.0
-Architecture: iphoneos-arm
-Maintainer: jjlulz
-Installed-Size: 156
-Depends: mobilesubstrate, firmware (>= 12.0)
-Conflicts: com.example.liquidglass, com.example.cc26
-Replaces: com.example.liquidglass, com.example.cc26
-Filename: debs/com.jjlulz.liquidglass_3.0.0_iphoneos-arm.deb
-Size: 11794
-MD5sum: ea4787715a1fa317f6b4781b3dd1269e
-SHA1: 69217a36a8173e8fa3787c1a0be11a108da41116
-SHA256: 189439add4f6039933df92f6bd23eceb2149aa7d70a36bd5a47d420542c7ec37
-Section: Tweaks
-Description: iOS 26 Liquid Glass inspired look for Control Center, dock, folders, banners, passcode keypad, search bar and lock screen clock on iOS 12
-Author: jjlulz
-Name: Liquid Gl(ass) remake [iOS 12]
-
-Package: com.jjlulz.liquidglass
-Version: 3.0.1
-Architecture: iphoneos-arm
-Maintainer: jjlulz
-Installed-Size: 156
-Depends: mobilesubstrate, firmware (>= 12.0)
-Conflicts: com.example.liquidglass, com.example.cc26
-Replaces: com.example.liquidglass, com.example.cc26
-Filename: debs/com.jjlulz.liquidglass_3.0.1_iphoneos-arm.deb
-Size: 13216
-MD5sum: be39f51df17a88a3f813041a36520218
-SHA1: 3598e5370ba6c331ef8b1341bd1eeed6a97172b6
-SHA256: b6be39e75791ebb5902168f63a25336b0087ee26cccf97a01a31a3173d844e63
-Section: Tweaks
-Description: iOS 26 Liquid Glass inspired look for Control Center, dock, folders, banners, passcode keypad, search bar and lock screen clock on iOS 12
-Author: jjlulz
-Name: Liquid Gl(ass) remake [iOS 12]
-
-Package: com.jjlulz.liquidglassswitches
-Version: 1.2.0
-Architecture: iphoneos-arm
-Maintainer: jjlulz
-Installed-Size: 156
-Depends: mobilesubstrate, firmware (>= 12.0), com.jjlulz.liquidglass (>= 3.0.0)
-Filename: debs/com.jjlulz.liquidglassswitches_1.2.0_iphoneos-arm.deb
-Size: 10774
-MD5sum: 69d2522e8437ff06fcd9a008b2d72d03
-SHA1: 534d02bebcbaa4dc4600de22c86d457ec108f212
-SHA256: e0f25339d4ddb1b4300bb1b09f31309cf28388184c31fa4a49877e2fa415734d
-Section: Tweaks
-Description: Glass edge, wide capsule thumb and iOS 26 colors on on/off switches (needs Liquid Gl(ass) remake)
-Author: jjlulz
-Name: Liquid Gl(ass) Switches [iOS 12]
-
 Package: com.jjlulz.signalbars
 Version: 1.0.0
 Architecture: iphoneos-arm
